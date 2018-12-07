@@ -15,4 +15,6 @@ Using Spanner is pretty straightforward, you just need a TextView* and an array 
         textView.setText(spanner.build());
         textView.setMovementMethod(LinkMovementMethod.getInstance());
 
-Thats all, you can edit click action in the class to adjust it to your needs
+Thats all, you can edit click action in the class to adjust it to your needs!
+
+*Spanner works best with a TextView set up with wrap_content width parameter
